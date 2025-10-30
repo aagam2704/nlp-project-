@@ -10,14 +10,14 @@
 - [x] Install Python dependencies from requirements.txt (fix pandas issue if needed)
 - [x] Start Kafka using Docker Compose
 - [x] Create Kafka topic 'twitter'
-- [ ] Seed MongoDB with initial data (optional, for testing)
+- [x] Seed MongoDB with initial data (optional, for testing)
 - [x] Run Kafka producer to send tweets
 - [x] Run PySpark consumer to process tweets and store in MongoDB
 - [x] Run Django dashboard
 
 ## Issues to Resolve
 - PowerShell syntax: Use ; instead of && for command chaining
-- Pandas installation failure on Windows: Try downgrading pandas version or use conda
+- Pandas installation failure on Windows: Pandas 2.3.3 is already installed, but requirements.txt specifies 2.2.2. Building from source fails. Consider updating requirements.txt to match installed version or use conda for installation.
 - Docker connection issue: Ensure Docker Desktop is running
 - Venv activation: Use correct path to activate script
 
